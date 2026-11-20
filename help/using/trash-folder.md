@@ -1,6 +1,6 @@
 ---
 title: Papierkorb-Ordner verwalten
-description: Erfahren Sie, wie Sie den Papierkorb-Ordner verwalten.
+description: Erfahren Sie, wie Sie Assets im Papierkorb-Ordner von Dynamic Media Classic wiederherstellen und dauerhaft löschen können.
 contentOwner: Rick Brough
 content-type: reference
 products: SG_EXPERIENCEMANAGER/Dynamic-Media-Classic
@@ -23,16 +23,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 6da2e49f8dde8d9bbedb1d4264f34d52548d0d6c
+source-git-commit: cab998ae67e6e2d3df94f183437a38fef08c987b
 workflow-type: tm+mt
-source-wordcount: 562
-ht-degree: 24%
-
+source-wordcount: '546'
+ht-degree: 23%
 ---
-
 # Papierkorb-Ordner verwalten{#managing-the-trash-folder}
 
-Elemente, die Sie aus Adobe Dynamic Media Classic löschen, werden in den Papierkorb-Ordner verschoben. Diese gelöschten Elemente bleiben sieben Tage lang in diesem Ordner, bis sie wiederhergestellt oder dauerhaft gelöscht werden. Sie können gelöschte Elemente untersuchen, indem Sie auf das **[!UICONTROL Papierkorb]**-Symbol unten in der Asset-Bibliothek klicken und Elemente auf der Papierkorb-Ordnerseite anzeigen.
+Elemente, die Sie aus Adobe Dynamic Media Classic löschen, werden in den Papierkorb-Ordner verschoben. Diese gelöschten Elemente bleiben bis zu sieben Tage in diesem Ordner, bis sie wiederhergestellt oder dauerhaft gelöscht werden. Sie können gelöschte Elemente untersuchen, indem Sie auf das **[!UICONTROL Papierkorb]**-Symbol unten in der Asset-Bibliothek klicken und Elemente auf der Papierkorb-Ordnerseite anzeigen.
+
+>[!IMPORTANT]
+>
+>Der Papierkorb-Ordner wird nicht unterstützt, wenn Dynamic Media in Adobe Experience Manager integriert ist. In diesen Umgebungen werden gelöschte Assets dauerhaft gelöscht und nicht in den Papierkorb-Ordner verschoben. <!-- CQDOC-23176 -->
 
 Alle Benutzer können Elemente aus dem Ordner „Papierkorb“ wiederherstellen, sie also wieder in die Ordner übertragen, aus denen sie gelöscht wurden. Alle Benutzer haben außerdem die Möglichkeit, den Ordner „Papierkorb“ zu leeren, also den gesamten Inhalt daraus zu löschen.
 
@@ -46,7 +48,6 @@ Durch das Löschen von Elementen aus dem Papierkorb-Ordner werden Elemente dauer
 
 Wenn Sie ein Element aus einem Ordner löschen, wird es im Ordner „Papierkorb“ abgelegt. Das Löschen eines Elements mit nachfolgendem Verschieben in den Ordner „Papierkorb“ ist mit folgenden Gegebenheiten bzw. Abläufen verbunden:
 
-* Obwohl das Element aus Ihrem Adobe Dynamic Media Classic-Ordner entfernt wurde, kann seine ID keinem anderen Asset zugewiesen werden, solange es im Papierkorb-Ordner verbleibt. Wenn Sie versuchen, ein Asset mit demselben Namen wie eine Datei im Papierkorb-Ordner hochzuladen, hängt Adobe Dynamic Media Classic eine Zahl an den Namen des Assets an.
 * Das Element kann nicht veröffentlicht werden. Selbst wenn das Element zum Veröffentlichen markiert wurde, als Sie es gelöscht haben, wird es nicht veröffentlicht.
 * Das Element verbleibt im Papierkorb-Ordner, bis es wiederhergestellt wird, sieben Tage vergehen oder jemand den Befehl **[!UICONTROL Leeren des Papierkorbs]** auswählt. Nach sieben Tagen wird das Element durch einen automatischen Löschvorgang dauerhaft gelöscht.
 
@@ -58,17 +59,17 @@ Gehen Sie wie folgt vor, um Assets aus dem Papierkorb-Ordner in den Ordnern wied
 
 1. Klicken Sie unten im Bedienfeld „Asset-Bibliothek“ auf das Symbol **[!UICONTROL Papierkorb]**, um den Papierkorb-Ordner zu öffnen.
 1. Wählen Sie das Asset bzw. die Assets aus, die Sie wiederherstellen möchten.
-1. Navigieren Sie **[!UICONTROL Datei]** > **[!UICONTROL Aus Papierkorb wiederherstellen]**.
+1. Klicken Sie **[!UICONTROL Datei]** > **[!UICONTROL Aus Papierkorb wiederherstellen]**.
 
-## Endgültiges Löschen der Assets im Ordner „Papierkorb“ {#permanently-deleting-assets-in-the-trash-folder}
+## Assets im Papierkorb-Ordner dauerhaft löschen {#permanently-deleting-assets-in-the-trash-folder}
 
 Wenn Sie Assets aus dem Ordner „Papierkorb“ löschen, werden sie endgültig aus dem System entfernt. Nach Ablauf von sieben Tagen werden Assets automatisch aus dem Ordner „Papierkorb“ gelöscht.
 
 Sie können Assets dauerhaft aus dem Papierkorb-Ordner löschen, indem Sie auf das Symbol **[!UICONTROL Papierkorb]** klicken. Führen Sie auf der Seite Papierkorb-Ordner einen der folgenden Schritte aus:
 
-* **Löschen einzelner Assets**: Sie können Assets dauerhaft löschen. Wählen Sie die gewünschten Assets aus und klicken Sie dann auf **[!UICONTROL Datei]** > **[!UICONTROL Leer aus Papierkorb]**.
+* **Löschen einzelner Assets**: Sie können Assets dauerhaft löschen. Wählen Sie die gewünschten Assets aus und klicken Sie dann auf **[!UICONTROL Datei]** > **[!UICONTROL Papierkorb leeren]**.
 
-* **Alle Assets löschen**: Navigieren Sie zu **[!UICONTROL Datei]** > **[!UICONTROL Leerer Papierkorb]**.
+* **Alle Assets löschen**: Klicken Sie auf **[!UICONTROL Datei]** > **[!UICONTROL Papierkorb leeren]**.
 
 >[!MORELIKETHIS]
 >
