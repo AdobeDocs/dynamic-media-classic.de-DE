@@ -34,14 +34,12 @@ topic_v2:
     internal-label: Implementation
 source-git-commit: b6221d5efb5aecba4c9081939487591676dd3d23
 workflow-type: tm+mt
-source-wordcount: 856
+source-wordcount: '856'
 ht-degree: 0%
-
 ---
-
 # Anmelden bei Adobe Analytics{#log-in-to-adobe-analytics}
 
-Vergewissern Sie sich, dass Sie Mitglied der Zugriffsgruppe für Webdienste in Adobe Analytics sind. Führen Sie diesen Schritt aus, bevor Sie sich anmelden, um Adobe Analytics-Berichte zu konfigurieren und Adobe Analytics-Berichtsvariablen mit Adobe Dynamic Media Classic-Ereignissen abzugleichen. Mitglieder dieser Gruppe können auf alle Berichte in den angegebenen Report Suites zugreifen. Führen Sie diese Aktion mithilfe der Experience Cloud Web Services-API aus, unabhängig von den in der Benutzeroberfläche konfigurierten Berechtigungen. Um ein Mitglied zur Gruppe hinzuzufügen, gehen Sie in Adobe Analytics zu **[!UICONTROL Admin Tools]** > **[!UICONTROL User Management]** > **[!UICONTROL Gruppen bearbeiten]**.
+Vergewissern Sie sich, dass Sie Mitglied der Zugriffsgruppe für Webdienste in Adobe Analytics sind. Führen Sie diesen Schritt aus, bevor Sie sich anmelden, um Adobe Analytics-Berichte zu konfigurieren und Adobe Analytics-Berichtsvariablen mit Adobe Dynamic Media Classic-Ereignissen abzugleichen. Mitglieder dieser Gruppe können auf alle Berichte in den angegebenen Report Suites zugreifen. Führen Sie diese Aktion mithilfe der Experience Cloud Web Services-API aus, unabhängig von den in der Benutzeroberfläche konfigurierten Berechtigungen. Um ein Mitglied zur Gruppe hinzuzufügen, navigieren Sie in Adobe Analytics zu **[!UICONTROL Admin Tools]** > **[!UICONTROL User Management]** > **[!UICONTROL Gruppen bearbeiten]**.
 
 Bei der Anmeldung haben Sie die Möglichkeit, Ihre Experience Cloud-Organisations-ID einzugeben, um die neueste Videoanalyseimplementierung zu verwenden. Wenn Sie Ihre ID nicht eingeben möchten, funktioniert die Videoberichte weiterhin. Es kann jedoch dazu führen, dass die Daten nicht korrekt mit anderen Daten für diesen Client außerhalb von Adobe Dynamic Media Classic integriert werden.
 
@@ -58,33 +56,33 @@ Integrieren von Dynamic Media Classic mit Adobe Analytics OAuth. Die Adobe Analy
 
    ![Neues Projekt erstellen](assets/analytics-oauth1.png)
 
-1. Wählen Sie eine der folgenden Optionen aus:
+1. Select bietet eine der folgenden Optionen:
 
-   * Klicken Sie oben auf der Seite auf der Registerkarte **[!UICONTROL Startseite]** auf **[!UICONTROL Neues Projekt erstellen]**.
-   * Wählen Sie oben auf der Seite die Registerkarte **[!UICONTROL Projekte]** aus. Klicken Sie in der rechten Ecke der Seite auf **[!UICONTROL Neues Projekt erstellen]**.
+   * Wählen Sie oben auf der Seite auf der Registerkarte **[!UICONTROL Startseite]** die Option **[!UICONTROL Neues Projekt erstellen]**.
+   * Wählen Sie oben auf der Seite die Registerkarte **[!UICONTROL Projekte]** aus. Wählen Sie in der rechten Ecke der Seite **[!UICONTROL Neues Projekt erstellen]**.
 
-1. Klicken Sie auf der Projektseite auf **[!UICONTROL API hinzufügen]**.
-1. Wählen Sie auf der **[!UICONTROL API hinzufügen]** die Option **[!UICONTROL Adobe Analytics]** aus.
+1. Wählen Sie auf der Projektseite **[!UICONTROL API hinzufügen]** aus.
+1. Wählen Sie auf der Seite **[!UICONTROL API hinzufügen]** **[!UICONTROL Adobe Analytics]** aus.
 1. Klicken Sie unten rechts auf der Seite auf **[!UICONTROL Weiter]**.
 
    ![API hinzufügen](assets/analytics-oauth2.png)
 
-1. Wählen Sie auf der Seite **[!UICONTROL `Configure API`]** die Option **[!UICONTROL USER AUTHENTICATION OAuth]** aus.
+1. Wählen Sie auf der Seite **[!UICONTROL `Configure API`]** **[!UICONTROL BENUTZERAUTHENTIFIZIERUNG OAuth]** aus.
 1. Klicken Sie unten rechts auf der Seite auf **[!UICONTROL Weiter]**.
-1. Wählen Sie auf der Seite **[!UICONTROL `Configure API`]** die Option **[!UICONTROL OAUTH 2.0 Web]** aus.
-1. Geben **[!UICONTROL im Textfeld]** Standard-Umleitungs-URI“ den folgenden Pfad genau wie folgt ein:
+1. Wählen Sie auf der Seite **[!UICONTROL `Configure API`]** **[!UICONTROL OAUTH 2.0 Web]** aus.
+1. Geben Sie im Textfeld **[!UICONTROL Standard-Umleitungs-URI]** den folgenden Pfad genau wie abgebildet ein:
 
    `https://exploreadobe.com/dynamic-media-upgrade/`
 
-1. Geben **[!UICONTROL im Textfeld]** Umleitungs-URI-Muster“ den folgenden Pfad genau wie abgebildet ein:
+1. Geben Sie im Textfeld **[!UICONTROL Umleitungs-URI-Muster]** den folgenden Pfad genau wie abgebildet ein:
 
    `https://exploreadobe\.com/dynamic-media-upgrade/`
 
-1. Klicken Sie unten rechts auf der Seite auf &quot;**[!UICONTROL API speichern]**.
+1. Klicken Sie unten rechts auf der Seite auf **[!UICONTROL Konfigurierte API speichern]**.
 1. Wählen Sie im Navigationsbereich links auf der Adobe Analytics-Seite unter **[!UICONTROL Anmeldedaten]** die Option **[!UICONTROL OAuth Web]** aus.
-1. Gehen **[!UICONTROL unter &quot;]**&quot; wie folgt vor:
-   * Wählen **[!UICONTROL unter]** Client-ID) die Option **[!UICONTROL Kopieren]** aus, um den Wert zu kopieren. Sie benötigen diesen Wert für die nachfolgende Analytics-Konfiguration im Dynamic Media Classic-Desktop-Programm.
-   * Wählen **[!UICONTROL unter &quot;]**&quot; die Option **[!UICONTROL Client-Geheimnis abrufen]** aus, um den zugehörigen Wert anzuzeigen. Wählen Sie **[!UICONTROL Kopieren]** aus, um den Wert zu kopieren. Sie benötigen diesen Wert für die nachfolgende Adobe Analytics-Konfiguration im Dynamic Media Classic-Desktop-Programm.
+1. Gehen Sie unter **[!UICONTROL Anmeldedaten]** wie folgt vor:
+   * Wählen Sie unter **[!UICONTROL Client-ID]** **[!UICONTROL Kopieren]**, um den Wert zu kopieren. Sie benötigen diesen Wert für die nachfolgende Analytics-Konfiguration im Dynamic Media Classic-Desktop-Programm.
+   * Wählen Sie unter **[!UICONTROL Client-Geheimnis]** die Option **[!UICONTROL Client-Geheimnis abrufen]**, um den zugehörigen Wert anzuzeigen. Select **[!UICONTROL Kopieren]**, um den Wert zu kopieren. Sie benötigen diesen Wert für die nachfolgende Adobe Analytics-Konfiguration im Dynamic Media Classic-Desktop-Programm.
 
 ## Konfigurieren von Adobe Analytics in Adobe Dynamic Media Classic {#configure-analytics-in-dmc}
 
@@ -97,32 +95,32 @@ Integrieren von Dynamic Media Classic mit Adobe Analytics OAuth. Die Adobe Analy
 >* In einem Bericht wird eine neue Tracking-Variable eingeführt, und Sie möchten eine bestimmte Viewer-Variable in der Dynamic Media Classic-Benutzeroberfläche mit dieser neuen Analytics-Variablen verknüpfen.
 >
 
-1. Navigieren Sie oben rechts im Adobe Dynamic Media Classic-Desktop-Programm zu **[!UICONTROL Einstellungen]** > **[!UICONTROL Anwendungseinstellungen]**.
-1. Wählen Sie im linken Bedienfeld unter **[!UICONTROL Anwendungseinstellungen]** die Option **[!UICONTROL Adobe Analytics]**.
-1. Wählen Sie auf der Seite **[!UICONTROL Adobe Analytics]** Konfiguration&rbrace; **[!UICONTROL Adobe Analytics-Anmeldung]** aus.
-1. Fügen Sie im Dialogfeld **[!UICONTROL Adobe Analytics]** im Feld **[!UICONTROL CLIENT-ID]** und im Feld **[!UICONTROL CLIENT-GEHEIMNIS]** die entsprechenden Werte ein, die Sie zuvor kopiert haben.
+1. Wechseln Sie oben rechts im Adobe Dynamic Media Classic-Desktop-Programm zu **[!UICONTROL Einrichtung]** > **[!UICONTROL Anwendungseinstellungen]**.
+1. Wählen Sie im linken Bedienfeld unter **[!UICONTROL Anwendungseinrichtung]** **[!UICONTROL Adobe Analytics]** aus.
+1. Wählen Sie auf der Seite **[!UICONTROL Adobe Analytics-Konfiguration]** **[!UICONTROL Adobe Analytics-Anmeldung]** aus.
+1. Fügen Sie im Dialogfeld **[!UICONTROL Adobe Analytics-Anmeldung]** in das Feld **[!UICONTROL CLIENT-ID]** und das Feld **[!UICONTROL CLIENT-GEHEIMNIS]** die entsprechenden Werte ein, die Sie zuvor kopiert haben.
 1. Wählen Sie unten rechts im Dialogfeld die Option **[!UICONTROL Anmelden]** aus und melden Sie sich bei Adobe IMS (Identity Management Services) an.
 
-   Bei erfolgreicher Anmeldung wird erneut das Adobe Analytics-Anmeldedialogfeld zusammen mit der Dropdown-Liste **[!UICONTROL UNTERNEHMEN]** angezeigt, in der die für Sie verfügbaren Unternehmen aufgeführt sind.
+   Bei erfolgreicher Anmeldung wird erneut das Dialogfeld &quot;Adobe Analytics-Anmeldung“ zusammen mit der Dropdown-Liste **[!UICONTROL UNTERNEHMEN]** angezeigt, in der die Unternehmen aufgeführt sind, die Ihnen zur Verfügung stehen.
 
-1. Wählen Sie aus **[!UICONTROL Dropdown]** Liste „UNTERNEHMEN“ ein Unternehmen aus.
+1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL UNTERNEHMEN]** eine Firma aus.
 
-   Nachdem Sie ein Unternehmen ausgewählt haben **[!UICONTROL wird die Dropdown]** Liste „SUITES“ angezeigt, in der die für das ausgewählte Unternehmen verfügbaren Report Suites aufgeführt sind.
+   Nachdem Sie ein Unternehmen ausgewählt haben, wird die Dropdown-Liste **[!UICONTROL SUITES]** angezeigt, in der die für das ausgewählte Unternehmen verfügbaren Report Suites aufgeführt sind.
 
-1. Wählen Sie aus **[!UICONTROL Dropdown]** Liste „SUITES“ eine Report Suite aus.
-
-   >[!NOTE]
-   >
-   >Standardmäßig müssen Benutzende beachten, dass die Dropdown-Listen **[!UICONTROL UNTERNEHMEN]** und **[!UICONTROL SUITES]** leer sind. Daher muss der Benutzer einen Wert aus jeder Liste auswählen.
-
-1. Klicken Sie **[!UICONTROL OK]**, um die Konfiguration zu speichern.
+1. Wählen Sie aus der Dropdownliste **[!UICONTROL SUITES]** eine Report Suite aus.
 
    >[!NOTE]
    >
-   >Das Feld **[!UICONTROL Adobe Analytics]** wird mit einem vorgeschlagenen Tracking-Server eines Drittanbieters ausgefüllt, der Ihrem Analytics-Namespace entspricht, wenn Sie auf **[!UICONTROL OK]** klicken. Wenn Sie einen anderen Tracking-Server verwenden, aktualisieren Sie ihn in diesem Feld, um Datenverlust zu vermeiden.
+   >Standardmäßig muss der/die Benutzende wissen, dass die Dropdown-Listen **[!UICONTROL UNTERNEHMEN]** und **[!UICONTROL SUITES]** leer sind. Daher muss der Benutzer einen Wert aus jeder Liste auswählen.
 
-1. Klicken Sie unten links auf der Seite &quot;Adobe Analytics-Konfiguration“ auf **[!UICONTROL Speichern]** um sicherzustellen, dass die Adobe Analytics-Kontokonfiguration aktualisiert wird.
+1. Select **[!UICONTROL OK]**, damit Sie die Konfiguration speichern können.
+
+   >[!NOTE]
+   >
+   >Das Feld **[!UICONTROL Adobe Analytics-Server]** wird mit einem vorgeschlagenen Tracking-Server eines Drittanbieters ausgefüllt, der Ihrem Analytics-Namespace entspricht, wenn Sie **[!UICONTROL OK]** auswählen. Wenn Sie einen anderen Tracking-Server verwenden, aktualisieren Sie ihn in diesem Feld, um Datenverlust zu vermeiden.
+
+1. Klicken Sie unten links auf der Seite &quot;Adobe Analytics-Konfiguration“ auf **[!UICONTROL Speichern]**, um sicherzustellen, dass die Adobe Analytics-Kontokonfiguration aktualisiert wird.
 
 >[!MORELIKETHIS]
 >
->* [Konfigurieren von Adobe Analytics-Berichten](configuring-analytics-reports.md#configuring_adobe_analytics_reports)
+>* [Adobe Analytics-Berichte konfigurieren](configuring-analytics-reports.md#configuring_adobe_analytics_reports)
